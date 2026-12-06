@@ -6,6 +6,7 @@ Power BI hackathon project on bank loan default risk. Built a data model of 4 ta
 A Power BI project made in a hackathon. I built it alone. It studies which bank loans default and why.
 
 ## Dashboard Preview
+![Data Model](data_model.png)
 ![Page 1](dashboard_page1.png)
 ![Page 2](dashboard_page2.png)
 
